@@ -1,0 +1,50 @@
+{
+  "master": "example_cut.mp4",
+  "duration_s": 16.0,
+  "style": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "caption_color": "0xF2E8CF"
+  },
+  "sfx_seed": 7,
+  "segments": [
+    {
+      "name": "hook",
+      "kind": "video",
+      "src": "media/source_clip.mp4",
+      "in": 5,
+      "dur": 6,
+      "captions": [
+        { "text": "the part they sent you", "t0": 0.8, "t1": 5.2 }
+      ]
+    },
+    {
+      "name": "lapse",
+      "kind": "video",
+      "src": "media/long_recording.mp4",
+      "in": 60,
+      "dur": 4,
+      "speed": 30,
+      "captions": [
+        { "text": "four hundred percent of an afternoon", "t0": 0.5, "t1": 3.5 }
+      ]
+    },
+    {
+      "name": "title",
+      "kind": "card",
+      "dur": 6,
+      "captions": [
+        { "text": "THE TITLE", "t0": 0.5, "t1": 6.0, "size": 96, "font": "title", "y": "h/2-60" },
+        { "text": "a subtitle that knows when to leave", "t0": 1.6, "t1": 6.0, "size": 24, "y": "h/2+60" }
+      ]
+    }
+  ],
+  "sfx": [
+    { "kind": "typeline", "t": 0.8, "chars": 22, "step": 0.045 },
+    { "kind": "typebar", "t": 6.5 },
+    { "kind": "swell", "t": 9.2, "dur": 1.4 },
+    { "kind": "stamp", "t": 10.6 },
+    { "kind": "typeline", "t": 11.1, "chars": 9, "step": 0.06 }
+  ]
+}
